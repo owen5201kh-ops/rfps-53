@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>高雄市前鎮區瑞豐國民小學 53 週年校慶運動會｜5動青春 3耀瑞豐</title>
+  <meta name="description" content="115 年 12 月 19 日（六）08:00，高雄市前鎮區瑞豐國民小學 53 週年校慶運動會「5動青春 3耀瑞豐」家長互動動態邀請函、年級專屬流程表、高清晰校園互動地圖與 Rui-Bo 闖關集章攻略。" />
+
+  <!-- Open Graph / LINE 分享預覽設定 -->
+  <meta property="og:title" content="5動青春 3耀瑞豐｜瑞豐國小 53 週年校慶運動會邀請函" />
+  <meta property="og:description" content="115 年 12 月 19 日（六）08:00 盛大登場！點開查詢孩子表演與賽跑時間、年級休息區互動地圖、Rui-Bo 闖關集章攻略。" />
+  <meta property="og:type" content="website" />
+
+  <!-- 100% 台灣正體中文字型：Noto Sans TC (嚴禁使用日文字型避免缺字與變形) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFFBF2',
+            creamSoft: '#F8F0DF',
+            coral: '#EE6C5B',
+            coralLight: '#FEF0EE',
+            sky: '#4DA6DB',
+            skyLight: '#ECF6FC',
+            sun: '#F5C542',
+            sunLight: '#FEF8E4',
+            grass: '#6BBF59',
+            grassLight: '#EEF8EC',
+            magenta: '#D91E75',
+            magentaLight: '#FCEBF3',
+            navy: '#1E3A5F',
+            charcoal: '#2D3748',
+            muted: '#5A6778'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', '"PingFang TC"', '"Microsoft JhengHei"', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 6px 20px -4px rgba(30, 58, 95, 0.08), 0 2px 6px -1px rgba(30, 58, 95, 0.04)',
+            soft: '0 4px 14px rgba(30, 58, 95, 0.06)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 全站字體銳利與高對比基礎設定 */
+    html, body {
+      font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      background-color: #FFFBF2;
+      color: #2D3748;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-image:
+        radial-gradient(#EADEC7 1px, transparent 1px),
+        radial-gradient(#F3E9D4 1px, #FFFBF2 1px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+    }
+
+    /* 頁頂三角彩旗微風輕擺（純裝飾，絕不影響文字） */
+    @keyframes buntingSway {
+      0%, 100% { transform: rotate(-1.2deg); }
+      50% { transform: rotate(1.2deg); }
+    }
+    .bunting-sway {
+      transform-origin: top center;
+      animation: buntingSway 4.8s ease-in-out infinite;
+    }
+
+    /* 瑞寶吉祥物輕快上下律動（僅使用 translateY，絕不使用 scale 避免任何模糊） */
+    @keyframes mascotFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .mascot-float {
+      animation: mascotFloat 3s ease-in-out infinite;
+    }
+
+    /* SVG 地圖文字絕對銳利設定（白邊光暈避免與線條重疊） */
+    .map-label {
+      font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      font-weight: 700;
+      paint-order: stroke;
+      stroke: #FFFFFF;
+      stroke-width: 3px;
+      stroke-linejoin: round;
+      user-select: none;
+    }
+    .map-label-plain {
+      font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    /* 地圖選取區域醒目金色脈衝發光外框 */
+    @keyframes goldPulse {
+      0%, 100% {
+        stroke: #F5C542;
+        stroke-width: 5px;
+        filter: drop-shadow(0 0 6px rgba(245, 197, 66, 0.95));
+      }
+      50% {
+        stroke: #D91E75;
+        stroke-width: 7px;
+        filter: drop-shadow(0 0 12px rgba(217, 30, 117, 0.85));
+      }
+    }
+    .map-zone {
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+    .map-zone-active rect,
+    .map-zone-active path,
+    .map-zone-active ellipse {
+      animation: goldPulse 1.3s ease-in-out infinite;
+    }
+    .map-zone-dimmed {
+      opacity: 0.38;
+    }
+
+    /* 隱藏橫向捲軸但保留流暢滑動 */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* 慶祝彩紙畫布（不阻擋任何點擊或干擾文字） */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* 底部導覽列安全區域適配 */
+    .bottom-nav-safe {
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+  </style>
+</head>
+<body class="text-[17px] leading-[1.7]">
+  <!-- 慶祝彩紙粒子特效層 -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- 懸浮清晰提示 Toast -->
+  <div id="toast-box" role="status" aria-live="polite" class="fixed top-5 left-1/2 -translate-x-1/2 z-[100] pointer-events-none opacity-0 transition-opacity duration-200">
+    <div class="bg-navy text-white text-base font-bold px-5 py-3.5 rounded-2xl shadow-lg border border-white/20 flex items-center gap-2 whitespace-nowrap">
+      <span id="toast-icon">✨</span>
+      <span id="toast-text">已完成操作</span>
+    </div>
+  </div>
+
+  <!-- 頂部飄揚三角彩旗裝飾 -->
+  <header class="w-full overflow-hidden pointer-events-none select-none">
+    <div class="max-w-2xl mx-auto">
+      <svg class="w-full h-12 sm:h-14 bunting-sway" viewBox="0 0 640 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M-10 4 Q 160 26, 320 8 Q 480 26, 650 4" stroke="#8C99A8" stroke-width="2" fill="none" />
+        <polygon points="16,9 48,14 30,40" fill="#EE6C5B" />
+        <polygon points="56,15 88,18 70,44" fill="#F5C542" />
+        <polygon points="96,18 128,20 111,46" fill="#4DA6DB" />
+        <polygon points="136,20 168,20 152,46" fill="#6BBF59" />
+        <polygon points="176,20 208,18 193,44" fill="#D91E75" />
+        <polygon points="216,18 248,14 234,40" fill="#F5C542" />
+        <polygon points="256,14 288,10 275,36" fill="#4DA6DB" />
+        <polygon points="304,9 336,9 320,36" fill="#EE6C5B" />
+        <polygon points="352,10 384,14 366,40" fill="#6BBF59" />
+        <polygon points="392,14 424,18 406,44" fill="#F5C542" />
+        <polygon points="432,18 464,20 447,46" fill="#4DA6DB" />
+        <polygon points="472,20 504,20 488,46" fill="#EE6C5B" />
+        <polygon points="512,20 544,18 529,44" fill="#D91E75" />
+        <polygon points="552,18 584,14 570,40" fill="#6BBF59" />
+        <polygon points="592,13 624,9 610,35" fill="#F5C542" />
+      </svg>
+    </div>
+  </header>
+
+  <!-- 主要內容區 -->
+  <main class="max-w-2xl mx-auto px-4 pt-1 pb-8 space-y-10">
+
+    <!-- ==================== 1. 迎賓首頁 & 即時倒數計時器 ==================== -->
+    <section id="sec-hero" class="scroll-mt-4 bg-white rounded-3xl border-2 border-[#EFE4CE] shadow-card p-5 sm:p-8 relative overflow-hidden">
+      <!-- 柔和角落背景色塊 -->
+      <div class="absolute -top-12 -left-12 w-36 h-36 rounded-full bg-skyLight pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute -top-10 -right-10 w-32 h-32 rounded-full bg-sunLight pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute -bottom-14 -right-12 w-40 h-40 rounded-full bg-grassLight pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative z-10 text-center">
+        <!-- 學校名稱標籤 -->
+        <div class="inline-flex items-center gap-1.5 bg-cream border border-[#E5D7BC] text-navy font-bold text-base px-4 py-1.5 rounded-full mb-3">
+          <span>🏫</span>
+          <span>高雄市前鎮區瑞豐國民小學</span>
+        </div>
+
+        <!-- 標題與主題標語 -->
+        <h1 class="text-2xl sm:text-3xl font-bold text-navy tracking-wide">
+          53 週年校慶運動會
+        </h1>
+        <div class="mt-2.5 inline-flex items-center justify-center gap-2.5 bg-creamSoft border-2 border-sun/60 px-6 py-2.5 rounded-2xl">
+          <span class="text-4xl sm:text-5xl font-black tracking-wider text-coral">5動青春</span>
+          <span class="text-4xl sm:text-5xl font-black tracking-wider text-navy">3耀瑞豐</span>
+        </div>
+
+        <!-- 瑞寶吉祥物互動區 -->
+        <div class="mt-5 flex flex-col items-center">
+          <!-- 加油對話氣泡 -->
+          <div id="mascot-speech" class="mb-2.5 bg-navy text-white text-base font-bold px-4 py-2.5 rounded-2xl shadow-soft max-w-sm">
+            歡迎蒞臨瑞豐國小 53 週年校慶！點我撒花慶祝！
+          </div>
+
+          <button type="button" id="mascot-btn" onclick="handleMascotClick()"
+                  aria-label="點擊瑞寶吉祥物觸發慶祝彩紙特效"
+                  class="relative w-44 h-44 sm:w-48 sm:h-48 rounded-full bg-gradient-to-b from-skyLight via-cream to-grassLight border-4 border-white shadow-card flex items-center justify-center focus:outline-none focus:ring-4 focus:ring-sun/60">
+            <!-- 內建高清向量版 Rui-Bo 瑞寶松鼠吉祥物（可透過 ASSET_CONFIG 替換外部圖片） -->
+            <div id="mascot-visual" class="w-36 h-36 sm:w-40 sm:h-40 mascot-float flex items-center justify-center">
+              <svg id="ruibo-mascot-svg" class="w-full h-full" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="瑞豐國小吉祥物瑞寶 Rui-Bo">
+                <!-- 地面陰影 -->
+                <ellipse cx="108" cy="204" rx="46" ry="7" fill="#E3D7C1" />
+                <!-- 四色葉尾：洋紅、黃、綠、藍 -->
+                <g stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round">
+                  <path d="M132 135 C 166 130, 186 110, 178 88 C 160 88, 142 104, 130 124 Z" fill="#D91E75" />
+                  <path d="M134 128 C 170 116, 194 94, 188 70 C 168 72, 148 90, 132 118 Z" fill="#F5C542" />
+                  <path d="M134 120 C 172 100, 198 76, 194 52 C 172 56, 150 78, 130 110 Z" fill="#6BBF59" />
+                  <path d="M148 95 C 182 86, 204 94, 202 114 C 186 108, 166 105, 144 108 Z" fill="#4DA6DB" />
+                </g>
+                <!-- 洋紅小背包 -->
+                <path d="M126 112 C 142 112, 148 134, 136 146 L 122 144 Z" fill="#D91E75" stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round" />
+                <!-- 藍色運動褲 -->
+                <path d="M74 152 L 130 152 L 134 180 L 106 180 L 102 167 L 96 180 L 70 180 Z" fill="#4DA6DB" stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round" />
+                <!-- 紅白運動鞋 -->
+                <g stroke="#1E3A5F" stroke-width="2.6" stroke-linejoin="round">
+                  <path d="M62 180 L 94 180 L 94 195 L 55 195 C 53 187, 57 180, 62 180 Z" fill="#EE6C5B" />
+                  <rect x="55" y="191" width="39" height="6" fill="#FFFFFF" />
+                  <path d="M104 180 L 136 180 C 141 180, 144 187, 142 195 L 104 195 Z" fill="#EE6C5B" />
+                  <rect x="104" y="191" width="38" height="6" fill="#FFFFFF" />
+                </g>
+                <!-- 揮舞的雙手 -->
+                <path d="M68 118 L 46 124 C 41 125, 42 134, 48 134 L 68 132 Z" fill="#D97236" stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round" />
+                <path d="M132 118 L 154 126 C 159 128, 156 136, 150 135 L 132 131 Z" fill="#D97236" stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round" />
+                <!-- 草綠色 Rui-Bo 連帽衛衣 -->
+                <path d="M68 110 C 78 103, 122 103, 132 110 L 138 153 L 64 153 Z" fill="#6BBF59" stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round" />
+                <line x1="65" y1="146" x2="137" y2="146" stroke="#1E3A5F" stroke-width="2" />
+                <path d="M93 112 L 91 126 M 106 112 L 108 126" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" />
+                <!-- 衛衣胸前 Rui-Bo 字樣與橡實 -->
+                <text x="98" y="139" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" font-weight="900" font-size="14">Rui-Bo</text>
+                <ellipse cx="124" cy="126" rx="4.5" ry="5.5" fill="#B57C43" stroke="#1E3A5F" stroke-width="1.5" />
+                <path d="M119 123 Q 124 119, 129 123 Z" fill="#6E4720" />
+                <!-- 頭部與耳朵 -->
+                <path d="M72 48 L 68 24 L 88 38 Z" fill="#D97236" stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round" />
+                <path d="M74 44 L 72 30 L 84 39 Z" fill="#F7A8B8" />
+                <path d="M108 36 L 122 18 L 128 45 Z" fill="#D97236" stroke="#1E3A5F" stroke-width="2.8" stroke-linejoin="round" />
+                <path d="M112 38 L 120 25 L 124 42 Z" fill="#F7A8B8" />
+                <path d="M62 74 C 60 44, 84 32, 106 34 C 130 36, 144 56, 140 82 C 138 102, 120 112, 98 112 C 74 112, 60 98, 62 74 Z" fill="#D97236" stroke="#1E3A5F" stroke-width="2.8" />
+                <!-- 奶油色臉龐 -->
+                <path d="M65 78 C 65 56, 82 48, 96 58 C 108 48, 128 56, 128 78 C 128 98, 114 109, 96 109 C 76 109, 63 97, 65 78 Z" fill="#FFFBF2" />
+                <!-- 藍色大眼睛 -->
+                <ellipse cx="81" cy="76" rx="8.5" ry="11" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2.4" />
+                <ellipse cx="82" cy="77" rx="5.8" ry="7.8" fill="#4DA6DB" />
+                <ellipse cx="82" cy="77" rx="3" ry="4.2" fill="#1E3A5F" />
+                <circle cx="80" cy="73" r="2.1" fill="#FFFFFF" />
+                <ellipse cx="110" cy="76" rx="8.5" ry="11" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2.4" />
+                <ellipse cx="109" cy="77" rx="5.8" ry="7.8" fill="#4DA6DB" />
+                <ellipse cx="109" cy="77" rx="3" ry="4.2" fill="#1E3A5F" />
+                <circle cx="107" cy="73" r="2.1" fill="#FFFFFF" />
+                <!-- 腮紅與微笑 -->
+                <ellipse cx="70" cy="90" rx="5.5" ry="3.2" fill="#F59BB0" opacity="0.85" />
+                <ellipse cx="121" cy="90" rx="5.5" ry="3.2" fill="#F59BB0" opacity="0.85" />
+                <ellipse cx="95" cy="86" rx="3" ry="2.2" fill="#EE6C5B" stroke="#1E3A5F" stroke-width="1.6" />
+                <path d="M88 92 Q 92 96, 95 91 Q 98 96, 102 92" stroke="#1E3A5F" stroke-width="2.2" stroke-linecap="round" fill="none" />
+                <path d="M90 93 C 90 102, 100 102, 100 93 Z" fill="#EE6C5B" stroke="#1E3A5F" stroke-width="1.8" />
+                <rect x="92.5" y="92.5" width="5" height="4" rx="1" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.4" />
+              </svg>
+            </div>
+          </button>
+        </div>
+
+        <!-- 活動資訊卡 -->
+        <div class="mt-5 bg-cream rounded-2xl border border-[#E7DAC1] p-4 sm:p-5 text-left space-y-2.5">
+          <div class="flex items-start gap-2.5 text-base sm:text-lg font-bold text-navy">
+            <span class="shrink-0">📅</span>
+            <span>115 年 12 月 19 日（六）08:00｜瑞豐國小校園｜全體親師生</span>
+          </div>
+          <div class="flex items-start gap-2.5 text-base text-coral font-bold">
+            <span class="shrink-0">⏰</span>
+            <span>請於 07:30–07:50 到校，08:00 前搬椅子到休息區就座！</span>
+          </div>
+        </div>
+
+        <!-- 即時倒數計時器（等寬數字 tabular-nums，絕不跳動模糊） -->
+        <div class="mt-5">
+          <p id="countdown-status" class="text-base sm:text-lg font-bold text-navy mb-2.5">
+            ⏳ 距離 53 週年校慶運動會開幕還有
+          </p>
+          <div class="grid grid-cols-4 gap-2.5 sm:gap-3">
+            <div class="bg-coralLight border-2 border-coral/35 rounded-2xl py-3.5 px-1 text-center">
+              <div id="cd-days" class="text-3xl sm:text-4xl font-black text-coral tabular-nums leading-none">--</div>
+              <div class="text-sm sm:text-base font-bold text-charcoal mt-1.5">天</div>
+            </div>
+            <div class="bg-sunLight border-2 border-sun/60 rounded-2xl py-3.5 px-1 text-center">
+              <div id="cd-hours" class="text-3xl sm:text-4xl font-black text-[#B87D0E] tabular-nums leading-none">--</div>
+              <div class="text-sm sm:text-base font-bold text-charcoal mt-1.5">時</div>
+            </div>
+            <div class="bg-skyLight border-2 border-sky/40 rounded-2xl py-3.5 px-1 text-center">
+              <div id="cd-mins" class="text-3xl sm:text-4xl font-black text-navy tabular-nums leading-none">--</div>
+              <div class="text-sm sm:text-base font-bold text-charcoal mt-1.5">分</div>
+            </div>
+            <div class="bg-grassLight border-2 border-grass/45 rounded-2xl py-3.5 px-1 text-center">
+              <div id="cd-secs" class="text-3xl sm:text-4xl font-black text-[#2E6B21] tabular-nums leading-none">--</div>
+              <div class="text-sm sm:text-base font-bold text-charcoal mt-1.5">秒</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 四個實用行動按鈕（相容 LINE 內建瀏覽器） -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
+          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E7%91%9E%E8%B1%90%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B853%E9%80%B1%E5%B9%B4%E6%A0%A1%E6%85%B6%E9%81%8B%E5%8B%95%E6%9C%83&dates=20261219T000000Z/20261219T044500Z&details=5%E5%8B%95%E9%9D%92%E6%98%A5%203%E8%80%80%E7%91%9E%E8%B1%90%EF%BC%81%E8%AB%8B%E6%96%BC07:30-07:50%E5%88%B0%E6%A0%A1%EF%BC%8C08:00%E9%96%8B%E5%B9%95%E5%BC%8F%E9%96%8B%E5%A7%8B%E3%80%82%E6%A0%A1%E5%85%A7%E4%B8%8D%E6%8F%90%E4%BE%9B%E6%B1%BD%E6%A9%9F%E8%BB%8A%E5%81%9C%E6%94%BE%E3%80%82&location=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E7%91%9E%E8%B1%90%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8"
+             target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2 bg-coral hover:bg-[#DC5B4A] text-white font-bold text-base py-3.5 px-4 rounded-2xl shadow-soft transition-colors">
+            <span>📅</span>
+            <span>加入 12/19 校慶日曆</span>
+          </a>
+
+          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E7%91%9E%E8%B1%90%E5%9C%8B%E5%B0%8F%E6%A0%A1%E6%85%B6%E9%81%8B%E5%8B%95%E6%9C%83%E8%A3%9C%E5%81%87&dates=20261224/20261225&details=115%E5%B9%B412%E6%9C%8824%E6%97%A5(%E5%9B%9B)%E6%9C%AC%E6%A0%A1%E9%81%8B%E5%8B%95%E6%9C%83%E8%A3%9C%E5%81%87%EF%BC%8C%E7%A5%9D%E5%A4%A7%E5%AE%B6%E5%81%87%E6%9C%9F%E6%84%89%E5%BF%AB%EF%BD%9E"
+             target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2 bg-sun hover:bg-[#E5B430] text-navy font-bold text-base py-3.5 px-4 rounded-2xl shadow-soft transition-colors">
+            <span>🗓️</span>
+            <span>加入 12/24 補假提醒</span>
+          </a>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E7%91%9E%E8%B1%90%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8"
+             target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2 bg-skyLight hover:bg-[#DCEFF9] text-navy border-2 border-sky/40 font-bold text-base py-3.5 px-4 rounded-2xl transition-colors">
+            <span>📍</span>
+            <span>Google 地圖導航</span>
+          </a>
+
+          <button type="button" onclick="copyInviteLink()"
+                  class="flex items-center justify-center gap-2 bg-grassLight hover:bg-[#DFEFE0] text-[#245A1A] border-2 border-grass/45 font-bold text-base py-3.5 px-4 rounded-2xl transition-colors">
+            <span>🔗</span>
+            <span>複製邀請函連結</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 「我的孩子在哪裡？」互動活動流程表 ==================== -->
+    <section id="sec-schedule" class="scroll-mt-4 space-y-4">
+      <div class="text-center">
+        <span class="inline-block bg-coralLight text-coral font-bold text-sm px-4 py-1 rounded-full border border-coral/25 mb-1.5">
+          專屬場次快速查詢
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black text-navy">
+          🏃 我的孩子在哪裡？
+        </h2>
+        <p class="text-base text-muted mt-1">
+          點選年級按鈕，立即查看該年級休息區與所有表演、賽跑時間
+        </p>
+      </div>
+
+      <!-- 年級篩選膠囊按鈕列 -->
+      <div id="grade-filter-bar" class="flex flex-wrap justify-center gap-2.5 bg-white p-4 rounded-3xl border border-[#EFE4CE] shadow-soft" role="tablist" aria-label="年級篩選器">
+        <!-- 由 JS 動態生成 -->
+      </div>
+
+      <!-- 專屬位置與重點卡（選取特定年級時顯示） -->
+      <div id="grade-spotlight-card" class="hidden bg-white rounded-3xl border-2 border-sun p-5 shadow-card space-y-3.5">
+        <div class="flex items-center justify-between gap-2">
+          <div class="inline-flex items-center gap-1.5 bg-coral text-white font-bold text-sm px-3.5 py-1 rounded-full">
+            <span>⭐</span>
+            <span id="spotlight-badge">專屬導覽</span>
+          </div>
+          <button type="button" onclick="selectGrade('all')" class="text-sm font-bold text-navy bg-creamSoft hover:bg-[#EDE1C8] px-3.5 py-1.5 rounded-full transition-colors">
+            返回全部流程
+          </button>
+        </div>
+
+        <h3 id="spotlight-title" class="text-xl sm:text-2xl font-black text-navy"></h3>
+
+        <div class="space-y-2.5 text-base">
+          <div class="bg-cream rounded-2xl p-4 border border-[#E9DCC3] flex items-start gap-2.5">
+            <span class="text-lg shrink-0">⛺</span>
+            <div>
+              <span class="font-bold text-navy">休息區位置：</span>
+              <span id="spotlight-rest" class="text-charcoal font-medium"></span>
+            </div>
+          </div>
+          <div class="bg-cream rounded-2xl p-4 border border-[#E9DCC3] flex items-start gap-2.5">
+            <span class="text-lg shrink-0">⏱️</span>
+            <div>
+              <span class="font-bold text-navy">出場時間摘要：</span>
+              <span id="spotlight-summary" class="text-charcoal"></span>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" id="spotlight-map-btn"
+                class="w-full flex items-center justify-center gap-2 bg-navy hover:bg-[#152B47] text-white font-bold text-base py-3.5 px-4 rounded-2xl transition-colors">
+          <span>🗺️</span>
+          <span>在地圖標示位置</span>
+        </button>
+      </div>
+
+      <!-- 活動流程清單卡片 -->
+      <div class="bg-white rounded-3xl border-2 border-[#EFE4CE] shadow-card p-4 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-[#EFE4CE]">
+          <h3 id="schedule-heading" class="text-lg sm:text-xl font-black text-navy">
+            完整活動流程表（共 26 項）
+          </h3>
+          <span class="text-sm font-bold text-muted bg-creamSoft px-3.5 py-1 rounded-full">115/12/19 (六)</span>
+        </div>
+
+        <div id="schedule-list" class="space-y-3.5">
+          <!-- 由 JS 動態渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. 彩色精簡互動校園地圖（960x720 高清晰 SVG） ==================== -->
+    <section id="sec-map" class="scroll-mt-4 space-y-4">
+      <div class="text-center">
+        <span class="inline-block bg-skyLight text-navy font-bold text-sm px-4 py-1 rounded-full border border-sky/35 mb-1.5">
+          高清晰向量平面圖
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black text-navy">
+          🗺️ 彩色互動校園地圖
+        </h2>
+        <p class="text-base text-muted mt-1">
+          支援縮放與全螢幕檢視，點擊按鈕或地圖色塊即可發光定位
+        </p>
+      </div>
+
+      <!-- 快速定位按鈕群組 -->
+      <div class="bg-white rounded-3xl border border-[#EFE4CE] p-4 shadow-soft space-y-3">
+        <!-- 活動功能區定位 -->
+        <div class="flex flex-wrap justify-center gap-2">
+          <button type="button" data-map-target="all" class="map-btn bg-navy text-white font-bold text-sm sm:text-base px-4 py-2 rounded-full transition-colors">
+            全部總覽
+          </button>
+          <button type="button" data-map-target="games" class="map-btn bg-grassLight text-[#245A1A] border border-grass/50 font-bold text-sm sm:text-base px-4 py-2 rounded-full transition-colors">
+            🎯 Rui-Bo 闖關區
+          </button>
+          <button type="button" data-map-target="checkin" class="map-btn bg-magentaLight text-magenta border border-magenta/40 font-bold text-sm sm:text-base px-4 py-2 rounded-full transition-colors">
+            📸 來賓報到與拍照區
+          </button>
+          <button type="button" data-map-target="stage" class="map-btn bg-sunLight text-[#8A5A00] border border-sun/70 font-bold text-sm sm:text-base px-4 py-2 rounded-full transition-colors">
+            🏆 司令台與檢錄處
+          </button>
+          <button type="button" data-map-target="kinder-fun" class="map-btn bg-coralLight text-coral border border-coral/40 font-bold text-sm sm:text-base px-4 py-2 rounded-full transition-colors">
+            🎈 幼兒園親子競賽
+          </button>
+        </div>
+
+        <!-- 各年級休息區快速定位 -->
+        <div class="pt-3 border-t border-[#EFE4CE] flex flex-wrap items-center justify-center gap-2">
+          <span class="text-sm font-bold text-muted mr-1">休息區：</span>
+          <button type="button" data-map-target="rest-kinder" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">幼兒園</button>
+          <button type="button" data-map-target="rest-g1" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">一年級</button>
+          <button type="button" data-map-target="rest-g2" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">二年級</button>
+          <button type="button" data-map-target="rest-g3" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">三年級</button>
+          <button type="button" data-map-target="rest-g4" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">四年級</button>
+          <button type="button" data-map-target="rest-g5" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">五年級</button>
+          <button type="button" data-map-target="rest-g6" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">六年級</button>
+          <button type="button" data-map-target="rest-special" class="map-btn bg-cream hover:bg-sunLight text-navy border border-[#E4D5B7] font-bold text-sm sm:text-base px-3.5 py-1.5 rounded-full transition-colors">特教班</button>
+        </div>
+      </div>
+
+      <!-- 地圖檢視器卡片（含縮放控制與全螢幕按鈕） -->
+      <div class="bg-white rounded-3xl border-2 border-[#EFE4CE] shadow-card p-3 sm:p-4 space-y-3">
+        <!-- 縮放與全螢幕工具列 -->
+        <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+          <div class="inline-flex items-center gap-1 bg-creamSoft p-1 rounded-xl border border-[#E5D7BC]">
+            <span class="text-sm font-bold text-muted px-2">縮放：</span>
+            <button type="button" onclick="setMapZoom(100)" data-zoom="100" class="zoom-btn bg-navy text-white text-sm font-bold px-3 py-1.5 rounded-lg transition-colors">100%</button>
+            <button type="button" onclick="setMapZoom(135)" data-zoom="135" class="zoom-btn text-navy hover:bg-white text-sm font-bold px-3 py-1.5 rounded-lg transition-colors">135%</button>
+            <button type="button" onclick="setMapZoom(170)" data-zoom="170" class="zoom-btn text-navy hover:bg-white text-sm font-bold px-3 py-1.5 rounded-lg transition-colors">170%</button>
+          </div>
+          <button type="button" onclick="openMapModal()" class="inline-flex items-center gap-1.5 bg-skyLight hover:bg-[#DCEFF9] text-navy border border-sky/40 text-sm font-bold px-3.5 py-2 rounded-xl transition-colors">
+            <span>🔍</span>
+            <span>全螢幕放大檢視</span>
+          </button>
+        </div>
+
+        <!-- 可拖曳捲動的地圖容器 -->
+        <div id="map-scroll-container" class="w-full overflow-auto rounded-2xl bg-[#F4EFE4] border border-[#E5D7BC]">
+          <div id="map-zoom-wrapper" style="width: 100%;" class="transition-[width] duration-200">
+            <!-- 960x720 高清晰繁體中文 SVG 校園平面圖（放大字體好閱讀） -->
+            <svg id="campus-svg" class="w-full h-auto block" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高雄市前鎮區瑞豐國民小學 53 週年校慶運動會彩色校園平面圖">
+              <!-- 外圍道路底色 -->
+              <rect x="0" y="0" width="960" height="720" fill="#EAE3D2" />
+              <!-- 校園圍牆範圍 -->
+              <rect x="52" y="46" width="856" height="628" rx="22" fill="#FFFDF9" stroke="#8C99A8" stroke-width="3.5" />
+
+              <!-- ==================== 四周道路與出入口 ==================== -->
+              <!-- 北側：瑞安街 / 北門 -->
+              <text x="480" y="30" text-anchor="middle" fill="#4A5568" font-size="18" class="map-label-plain">瑞 安 街</text>
+              <rect x="372" y="32" width="92" height="28" rx="8" fill="#4DA6DB" />
+              <text x="418" y="52" text-anchor="middle" fill="#FFFFFF" font-size="16" class="map-label-plain">北門</text>
+
+              <!-- 南側：瑞隆路 / 校門口 / 警衛室 -->
+              <text x="480" y="706" text-anchor="middle" fill="#4A5568" font-size="18" class="map-label-plain">瑞 隆 路</text>
+              <rect x="684" y="656" width="122" height="30" rx="8" fill="#EE6C5B" />
+              <text x="745" y="677" text-anchor="middle" fill="#FFFFFF" font-size="16" class="map-label-plain">校門口 ⬇</text>
+              <rect x="612" y="626" width="66" height="38" rx="6" fill="#E6DEC8" stroke="#718096" stroke-width="1.8" />
+              <text x="645" y="651" text-anchor="middle" fill="#2D3748" font-size="15" class="map-label-plain">警衛室</text>
+
+              <!-- 西側：瑞福路 / 西門 -->
+              <text x="26" y="360" text-anchor="middle" fill="#4A5568" font-size="18" class="map-label-plain" writing-mode="tb">瑞 福 路</text>
+              <rect x="36" y="180" width="32" height="76" rx="8" fill="#6BBF59" />
+              <text x="52" y="218" text-anchor="middle" fill="#FFFFFF" font-size="16" class="map-label-plain" writing-mode="tb">西門</text>
+
+              <!-- 東側：武營路 / 東門 -->
+              <text x="934" y="360" text-anchor="middle" fill="#4A5568" font-size="18" class="map-label-plain" writing-mode="tb">武 營 路</text>
+              <rect x="892" y="286" width="32" height="76" rx="8" fill="#6BBF59" />
+              <text x="908" y="324" text-anchor="middle" fill="#FFFFFF" font-size="16" class="map-label-plain" writing-mode="tb">東門</text>
+
+              <!-- ==================== 校舍建築物 ==================== -->
+              <!-- 精進樓（西側） -->
+              <g class="map-zone" data-zone="buildings" onclick="highlightMap('all', '精進樓位於校園西側，東側緊鄰幼兒園、六年級與五年級休息區。')">
+                <rect x="74" y="68" width="98" height="240" rx="12" fill="#DCEBF7" stroke="#4DA6DB" stroke-width="2.5" />
+                <text x="123" y="188" text-anchor="middle" fill="#1E3A5F" font-size="22" class="map-label-plain" writing-mode="tb">精進樓</text>
+              </g>
+
+              <!-- 采豐樓（中央南側橫向大棟） -->
+              <g class="map-zone" data-zone="buildings" onclick="highlightMap('checkin', '采豐樓 1F 東側玄關設有「來賓報到處」、「健康飲食大冒險」與「拍照區」；東翼設有「2F校長室 貴賓交流區」。')">
+                <rect x="148" y="376" width="632" height="90" rx="12" fill="#DCEBF7" stroke="#4DA6DB" stroke-width="2.5" />
+                <text x="340" y="430" text-anchor="middle" fill="#1E3A5F" font-size="24" class="map-label-plain">采 豐 樓</text>
+                <!-- 2F校長室 貴賓交流區 -->
+                <rect x="594" y="384" width="174" height="58" rx="10" fill="#FEF8E4" stroke="#D69E2E" stroke-width="2" />
+                <text x="681" y="408" text-anchor="middle" fill="#744210" font-size="16" class="map-label-plain">2F校長室</text>
+                <text x="681" y="431" text-anchor="middle" fill="#744210" font-size="16" class="map-label-plain">貴賓交流區</text>
+              </g>
+
+              <!-- 廚房（最東側） -->
+              <g class="map-zone" data-zone="buildings">
+                <rect x="814" y="376" width="66" height="114" rx="10" fill="#EBE5D5" stroke="#8C99A8" stroke-width="2" />
+                <text x="847" y="433" text-anchor="middle" fill="#4A5568" font-size="18" class="map-label-plain" writing-mode="tb">廚房</text>
+                <line x1="780" y1="421" x2="814" y2="421" stroke="#8C99A8" stroke-width="3" stroke-dasharray="4 3" />
+              </g>
+
+              <!-- 思源樓與兩側連接走廊（南側中央） -->
+              <g class="map-zone" data-zone="buildings">
+                <rect x="444" y="514" width="96" height="100" rx="12" fill="#DCEBF7" stroke="#4DA6DB" stroke-width="2.5" />
+                <text x="492" y="570" text-anchor="middle" fill="#1E3A5F" font-size="20" class="map-label-plain">思源樓</text>
+                <!-- 左側連接走廊 -->
+                <rect x="408" y="514" width="30" height="100" rx="6" fill="#F2ECE0" stroke="#8C99A8" stroke-width="1.6" />
+                <text x="423" y="564" text-anchor="middle" fill="#4A5568" font-size="14" class="map-label-plain" writing-mode="tb">連接走廊</text>
+                <!-- 右側連接走廊 -->
+                <rect x="546" y="514" width="30" height="100" rx="6" fill="#F2ECE0" stroke="#8C99A8" stroke-width="1.6" />
+                <text x="561" y="564" text-anchor="middle" fill="#4A5568" font-size="14" class="map-label-plain" writing-mode="tb">連接走廊</text>
+              </g>
+
+              <!-- 植物教材園 -->
+              <g class="map-zone" data-zone="buildings">
+                <rect x="296" y="624" width="128" height="40" rx="8" fill="#EEF8EC" stroke="#6BBF59" stroke-width="1.8" />
+                <text x="360" y="650" text-anchor="middle" fill="#245A1A" font-size="16" class="map-label-plain">植物教材園</text>
+              </g>
+
+              <!-- ==================== 操場與南北跑道 ==================== -->
+              <g class="map-zone" data-zone="tracks" onclick="highlightMap('tracks', '北跑道進行二、三、幼兒園全員賽跑；南跑道進行開幕進場、特教班與一年級賽跑；操場中央為各年級大會表演與趣味競賽。')">
+                <!-- 紅色跑道外圈 -->
+                <rect x="304" y="138" width="440" height="154" rx="77" fill="#F6ACA1" stroke="#EE6C5B" stroke-width="3" />
+                <!-- 綠色草地內場 -->
+                <rect x="346" y="170" width="356" height="90" rx="45" fill="#BEE6B5" stroke="#6BBF59" stroke-width="2.5" />
+
+                <!-- 操場中央文字 -->
+                <text x="524" y="210" text-anchor="middle" fill="#1E4620" font-size="20" class="map-label">操場中央表演區</text>
+                <text x="524" y="236" text-anchor="middle" fill="#245A1A" font-size="15" class="map-label">各年級大會表演・趣味競賽</text>
+
+                <!-- 表演進場準備位置（北側） -->
+                <rect x="424" y="110" width="200" height="28" rx="8" fill="#FEF8E4" stroke="#D69E2E" stroke-width="1.8" />
+                <text x="524" y="130" text-anchor="middle" fill="#744210" font-size="15" class="map-label-plain">表演進場準備位置</text>
+
+                <!-- 北跑道白底標籤 -->
+                <rect x="364" y="142" width="320" height="26" rx="13" fill="#FFFFFF" stroke="#EE6C5B" stroke-width="1.6" />
+                <text x="524" y="161" text-anchor="middle" fill="#B83227" font-size="15" class="map-label-plain">北跑道（二、三、幼兒園賽跑）</text>
+
+                <!-- 南跑道白底標籤 -->
+                <rect x="342" y="263" width="364" height="26" rx="13" fill="#FFFFFF" stroke="#EE6C5B" stroke-width="1.6" />
+                <text x="524" y="282" text-anchor="middle" fill="#B83227" font-size="15" class="map-label-plain">南跑道（開幕進場、特教班、一年級）</text>
+              </g>
+
+              <!-- 升旗台 -->
+              <g class="map-zone" data-zone="stage">
+                <rect x="266" y="182" width="32" height="66" rx="6" fill="#FEF8E4" stroke="#D69E2E" stroke-width="1.8" />
+                <text x="282" y="215" text-anchor="middle" fill="#744210" font-size="15" class="map-label-plain" writing-mode="tb">升旗台</text>
+              </g>
+
+              <!-- 東北角活動區：半戶外球場 / 幼兒園親子趣味競賽 / 遊戲區 -->
+              <g class="map-zone" data-zone="kinder-fun rest-kinder" onclick="highlightMap('kinder-fun', '校園東北角設有「半戶外球場」與「幼兒園親子趣味競賽」專區，南側緊鄰遊戲區！')">
+                <rect x="774" y="64" width="118" height="100" rx="12" fill="#FEF0EE" stroke="#EE6C5B" stroke-width="2.2" />
+                <text x="833" y="92" text-anchor="middle" fill="#B83227" font-size="16" class="map-label-plain">半戶外球場</text>
+                <text x="833" y="118" text-anchor="middle" fill="#1E3A5F" font-size="15" class="map-label-plain">幼兒園親子</text>
+                <text x="833" y="140" text-anchor="middle" fill="#1E3A5F" font-size="15" class="map-label-plain">趣味競賽</text>
+              </g>
+
+              <g class="map-zone" data-zone="buildings">
+                <rect x="812" y="176" width="72" height="92" rx="12" fill="#E6F7F2" stroke="#38B2AC" stroke-width="2" />
+                <text x="848" y="222" text-anchor="middle" fill="#1D6F6A" font-size="18" class="map-label-plain" writing-mode="tb">遊戲區</text>
+              </g>
+
+              <!-- ==================== 司令台 / 頒獎區 / 來賓座位區 / 音控與頒獎準備區 / 檢錄處 ==================== -->
+              <g class="map-zone" data-zone="stage" onclick="highlightMap('stage', '司令台、頒獎區與來賓座位區位於操場南側中央（采豐樓前方）；檢錄處與音控・頒獎準備區位於司令台西側。')">
+                <!-- 頒獎區 -->
+                <rect x="424" y="294" width="92" height="26" rx="7" fill="#FEF8E4" stroke="#D69E2E" stroke-width="1.8" />
+                <text x="470" y="313" text-anchor="middle" fill="#744210" font-size="15" class="map-label-plain">頒獎區</text>
+                <!-- 司令台 -->
+                <path d="M402 323 L 538 323 L 528 350 L 412 350 Z" fill="#F5C542" stroke="#B7791F" stroke-width="2.2" />
+                <text x="470" y="343" text-anchor="middle" fill="#1E3A5F" font-size="17" class="map-label-plain">司 令 台</text>
+                <!-- 來賓座位區 -->
+                <rect x="412" y="352" width="116" height="22" rx="6" fill="#FFFFFF" stroke="#D69E2E" stroke-width="1.5" />
+                <text x="470" y="368" text-anchor="middle" fill="#744210" font-size="14" class="map-label-plain">來賓座位區</text>
+                <!-- 檢錄處 -->
+                <rect x="206" y="300" width="84" height="32" rx="8" fill="#ECF6FC" stroke="#4DA6DB" stroke-width="2" />
+                <text x="248" y="322" text-anchor="middle" fill="#1E3A5F" font-size="16" class="map-label-plain">檢錄處</text>
+                <!-- 音控與頒獎準備區 -->
+                <rect x="256" y="338" width="142" height="32" rx="8" fill="#ECF6FC" stroke="#4DA6DB" stroke-width="2" />
+                <text x="327" y="360" text-anchor="middle" fill="#1E3A5F" font-size="15" class="map-label-plain">音控・頒獎準備</text>
+              </g>
+
+              <!-- ==================== 八大年級休息區 ==================== -->
+              <!-- 幼兒園休息區（精進樓北側） -->
+              <g class="map-zone" data-zone="rest-kinder" onclick="highlightMap('rest-kinder', '幼兒園休息區：位於精進樓東側靠北（近北門瑞安街）；東北角半戶外球場另有親子趣味競賽。')">
+                <rect x="182" y="68" width="78" height="68" rx="10" fill="#FCEBF3" stroke="#D91E75" stroke-width="2.2" />
+                <text x="221" y="98" text-anchor="middle" fill="#9B1554" font-size="16" class="map-label-plain">幼兒園</text>
+                <text x="221" y="120" text-anchor="middle" fill="#9B1554" font-size="15" class="map-label-plain">休息區</text>
+              </g>
+
+              <!-- 六年級休息區（精進樓中側） -->
+              <g class="map-zone" data-zone="rest-g6" onclick="highlightMap('rest-g6', '六年級休息區：位於精進樓東側中央（幼兒園與五年級休息區之間）。')">
+                <rect x="182" y="146" width="78" height="68" rx="10" fill="#ECF6FC" stroke="#4DA6DB" stroke-width="2.2" />
+                <text x="221" y="176" text-anchor="middle" fill="#1E3A5F" font-size="16" class="map-label-plain">六年級</text>
+                <text x="221" y="198" text-anchor="middle" fill="#1E3A5F" font-size="15" class="map-label-plain">休息區</text>
+              </g>
+
+              <!-- 五年級休息區（精進樓南側） -->
+              <g class="map-zone" data-zone="rest-g5" onclick="highlightMap('rest-g5', '五年級休息區：位於精進樓東側靠南（升旗台西側）。')">
+                <rect x="182" y="224" width="78" height="68" rx="10" fill="#FEF0EE" stroke="#EE6C5B" stroke-width="2.2" />
+                <text x="221" y="254" text-anchor="middle" fill="#B83227" font-size="16" class="map-label-plain">五年級</text>
+                <text x="221" y="276" text-anchor="middle" fill="#B83227" font-size="15" class="map-label-plain">休息區</text>
+              </g>
+
+              <!-- 四年級休息區（操場北側偏西） -->
+              <g class="map-zone" data-zone="rest-g4" onclick="highlightMap('rest-g4', '四年級休息區：位於操場北側偏西（北門西側、精進樓東北方）。')">
+                <rect x="274" y="66" width="150" height="38" rx="10" fill="#F3E8FF" stroke="#805AD5" stroke-width="2.2" />
+                <text x="349" y="91" text-anchor="middle" fill="#553C9A" font-size="16" class="map-label-plain">四年級休息區</text>
+              </g>
+
+              <!-- 三年級休息區（操場北側中央） -->
+              <g class="map-zone" data-zone="rest-g3" onclick="highlightMap('rest-g3', '三年級休息區：位於操場北側中央（北門正南方）。')">
+                <rect x="440" y="66" width="154" height="38" rx="10" fill="#EEF8EC" stroke="#6BBF59" stroke-width="2.2" />
+                <text x="517" y="91" text-anchor="middle" fill="#245A1A" font-size="16" class="map-label-plain">三年級休息區</text>
+              </g>
+
+              <!-- 二年級休息區（操場北側偏東） -->
+              <g class="map-zone" data-zone="rest-g2" onclick="highlightMap('rest-g2', '二年級休息區：位於操場北側偏東（半戶外球場西側）。')">
+                <rect x="610" y="66" width="152" height="38" rx="10" fill="#FEF8E4" stroke="#D69E2E" stroke-width="2.2" />
+                <text x="686" y="91" text-anchor="middle" fill="#744210" font-size="16" class="map-label-plain">二年級休息區</text>
+              </g>
+
+              <!-- 一年級休息區（操場東側 + 東南側兩處皆高亮） -->
+              <g class="map-zone" data-zone="rest-g1" onclick="highlightMap('rest-g1', '一年級休息區：分布於操場東側彎道旁，以及操場東南側（采豐樓東北方、近東門武營路）。')">
+                <rect x="756" y="154" width="42" height="132" rx="10" fill="#ECF6FC" stroke="#4DA6DB" stroke-width="2.2" />
+                <text x="777" y="220" text-anchor="middle" fill="#1E3A5F" font-size="16" class="map-label-plain" writing-mode="tb">一年級休息區</text>
+                <rect x="610" y="302" width="156" height="38" rx="10" fill="#ECF6FC" stroke="#4DA6DB" stroke-width="2.2" />
+                <text x="688" y="327" text-anchor="middle" fill="#1E3A5F" font-size="16" class="map-label-plain">一年級休息區</text>
+              </g>
+
+              <!-- 特教班休息區（操場南側偏西、檢錄處旁） -->
+              <g class="map-zone" data-zone="rest-special" onclick="highlightMap('rest-special', '特教班休息區：位於操場南側偏西（檢錄處東側），緊鄰南跑道，觀賽動線最方便！')">
+                <rect x="298" y="296" width="118" height="36" rx="10" fill="#FEF5E7" stroke="#DD6B20" stroke-width="2.2" />
+                <text x="357" y="320" text-anchor="middle" fill="#9C4221" font-size="15" class="map-label-plain">特教班休息區</text>
+              </g>
+
+              <!-- ==================== 兩大玄關重點區 ==================== -->
+              <!-- 思源樓玄關（Rui-Bo 闖關 1–6 關・服務台） -->
+              <g class="map-zone" data-zone="games" onclick="highlightMap('games', '思源樓玄關（左下）：設有服務台（領闖關卡＆投摸彩箱）以及 1～6 關：方塊次元、機智警察生活、拒毒萌芽小尖兵、童心結力、搶救地球大作戰、護齒小博士！')">
+                <rect x="74" y="484" width="326" height="134" rx="16" fill="#EEF8EC" stroke="#6BBF59" stroke-width="2.8" />
+                <text x="237" y="512" text-anchor="middle" fill="#245A1A" font-size="17" class="map-label-plain">🎯 思源樓玄關（闖關 1–6 關）</text>
+
+                <rect x="86" y="524" width="96" height="38" rx="8" fill="#FFFFFF" stroke="#6BBF59" stroke-width="1.5" />
+                <text x="134" y="549" text-anchor="middle" fill="#245A1A" font-size="14" class="map-label-plain">1.方塊次元</text>
+
+                <rect x="190" y="524" width="96" height="38" rx="8" fill="#FFFFFF" stroke="#6BBF59" stroke-width="1.5" />
+                <text x="238" y="549" text-anchor="middle" fill="#245A1A" font-size="14" class="map-label-plain">2.機智警察</text>
+
+                <rect x="294" y="524" width="96" height="38" rx="8" fill="#FEF8E4" stroke="#D69E2E" stroke-width="1.8" />
+                <text x="342" y="549" text-anchor="middle" fill="#744210" font-size="15" class="map-label-plain">★ 服務台</text>
+
+                <rect x="86" y="570" width="96" height="38" rx="8" fill="#FFFFFF" stroke="#6BBF59" stroke-width="1.5" />
+                <text x="134" y="595" text-anchor="middle" fill="#245A1A" font-size="14" class="map-label-plain">3.拒毒萌芽</text>
+
+                <rect x="190" y="570" width="96" height="38" rx="8" fill="#FFFFFF" stroke="#6BBF59" stroke-width="1.5" />
+                <text x="238" y="595" text-anchor="middle" fill="#245A1A" font-size="14" class="map-label-plain">4.童心結力</text>
+
+                <rect x="294" y="570" width="96" height="38" rx="8" fill="#FFFFFF" stroke="#6BBF59" stroke-width="1.5" />
+                <text x="342" y="595" text-anchor="middle" fill="#245A1A" font-size="13.5" class="map-label-plain">5.地球/6.護齒</text>
+              </g>
+
+              <!-- 采豐樓玄關（來賓報到處・健康飲食大冒險・拍照區） -->
+              <g class="map-zone" data-zone="checkin games" onclick="highlightMap('checkin', '采豐樓玄關（右下、校門口進來左手邊）：設有「來賓報到處」、第 7 關「健康飲食大冒險」與「拍照區」；東翼設有「2F校長室 貴賓交流區」。')">
+                <rect x="590" y="484" width="276" height="134" rx="16" fill="#FCEBF3" stroke="#D91E75" stroke-width="2.8" />
+                <text x="728" y="512" text-anchor="middle" fill="#9B1554" font-size="17" class="map-label-plain">📸 采豐樓玄關</text>
+
+                <rect x="604" y="524" width="114" height="46" rx="8" fill="#FFFFFF" stroke="#D91E75" stroke-width="1.6" />
+                <text x="661" y="553" text-anchor="middle" fill="#9B1554" font-size="15" class="map-label-plain">來賓報到處</text>
+
+                <rect x="728" y="524" width="126" height="46" rx="8" fill="#EEF8EC" stroke="#6BBF59" stroke-width="1.6" />
+                <text x="791" y="545" text-anchor="middle" fill="#245A1A" font-size="14" class="map-label-plain">7.健康飲食</text>
+                <text x="791" y="563" text-anchor="middle" fill="#245A1A" font-size="14" class="map-label-plain">大冒險</text>
+
+                <rect x="666" y="578" width="136" height="30" rx="8" fill="#FEF8E4" stroke="#D69E2E" stroke-width="1.6" />
+                <text x="734" y="599" text-anchor="middle" fill="#744210" font-size="15" class="map-label-plain">📷 拍照區</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 地圖即時導覽說明卡 -->
+        <div class="bg-cream rounded-2xl border border-[#E5D7BC] p-4 flex items-start gap-3">
+          <span class="text-xl shrink-0">🧭</span>
+          <div class="text-base text-charcoal leading-relaxed">
+            <span class="font-bold text-navy">位置導覽：</span>
+            <span id="map-guide-text">請由南側「瑞隆路校門口」或北側「瑞安街北門」步行入校。點擊上方按鈕或地圖色塊即可高亮對應區域！</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. 「Rui-Bo 闖關遊樂趣」互動數位集章卡 ==================== -->
+    <section id="sec-game" class="scroll-mt-4 space-y-4">
+      <div class="text-center">
+        <span class="inline-block bg-grassLight text-[#245A1A] font-bold text-sm px-4 py-1 rounded-full border border-grass/40 mb-1.5">
+          09:50 – 11:50 親子同樂
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black text-navy">
+          🎯 Rui-Bo 闖關遊樂趣
+        </h2>
+        <p class="text-base text-muted mt-1">
+          點擊下方關卡即可蓋上「已闖關」印章，集滿 5 關以上可投入摸彩箱！
+        </p>
+      </div>
+
+      <!-- 數位集章進度條 -->
+      <div class="bg-white rounded-3xl border-2 border-grass/45 p-4 sm:p-5 shadow-card space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-lg font-bold text-navy">
+            🏅 集章進度：<span id="stamp-count" class="text-2xl font-black text-[#245A1A] tabular-nums">0</span> / 7 關
+          </div>
+          <span id="stamp-badge" class="text-sm font-bold px-3.5 py-1 rounded-full bg-creamSoft text-muted">
+            還差 5 關達摸彩資格
+          </span>
+        </div>
+        <div class="w-full h-4 bg-creamSoft rounded-full overflow-hidden border border-[#E7DAC1]">
+          <div id="stamp-bar" class="h-full bg-gradient-to-r from-grass to-sun rounded-full transition-[width] duration-300" style="width: 0%;"></div>
+        </div>
+        <!-- 集滿 5 關醒目恭喜橫幅 -->
+        <div id="stamp-congrats" class="hidden bg-coralLight border-2 border-coral rounded-2xl p-4 text-base font-bold text-coral flex items-center gap-2">
+          <span>🎉</span>
+          <span>恭喜集滿 5 關以上！別忘了將紙本摸彩券投入「思源樓玄關服務台」摸彩箱喔！</span>
+        </div>
+      </div>
+
+      <!-- 分區一：思源樓玄關（6 關＋服務台） -->
+      <div class="bg-white rounded-3xl border-2 border-[#EFE4CE] shadow-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="bg-grass text-white text-sm font-bold px-3 py-1 rounded-lg">區域 A</span>
+            <h3 class="text-lg sm:text-xl font-black text-navy">思源樓玄關（6 關＋服務台）</h3>
+          </div>
+          <button type="button" onclick="jumpToMap('games')" class="text-sm font-bold text-sky hover:underline shrink-0">查看地圖 ↗</button>
+        </div>
+        <div id="stations-siyuan" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <!-- 由 JS 渲染 1~6 關 -->
+        </div>
+      </div>
+
+      <!-- 分區二：采豐樓玄關（1 關＋拍照區） -->
+      <div class="bg-white rounded-3xl border-2 border-magenta/30 shadow-card p-4 sm:p-5 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="bg-magenta text-white text-sm font-bold px-3 py-1 rounded-lg">區域 B</span>
+            <h3 class="text-lg sm:text-xl font-black text-navy">采豐樓玄關（1 關＋拍照區）</h3>
+          </div>
+          <button type="button" onclick="jumpToMap('checkin')" class="text-sm font-bold text-magenta hover:underline shrink-0">查看地圖 ↗</button>
+        </div>
+        <div id="stations-caifeng" class="grid grid-cols-1 gap-3">
+          <!-- 由 JS 渲染第 7 關 -->
+        </div>
+      </div>
+
+      <!-- 官方闖關說明三點 + 貼心備註 -->
+      <div class="bg-sunLight rounded-3xl border-2 border-sun p-5 space-y-3 text-base text-charcoal">
+        <h3 class="text-lg sm:text-xl font-black text-[#744210] flex items-center gap-1.5">
+          <span>🎁</span>
+          <span>闖關說明與摸彩辦法</span>
+        </h3>
+        <ol class="space-y-2 list-decimal list-inside font-medium">
+          <li>學生闖關卡在班上發放，當天闖關卡請至服務台領取。</li>
+          <li>完成 5 關以上的摸彩券請投入服務台的摸彩箱，下週進行抽獎。</li>
+          <li>參加闖關活動人數眾多，請耐心排隊等候。</li>
+        </ol>
+        <p class="text-sm text-[#744210] pt-2.5 border-t border-sun/50">
+          ※ 本網頁集章為手機輔助紀錄，正式摸彩請使用紙本闖關卡蓋章並投入服務台摸彩箱。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 5. 家長必看注意事項 ==================== -->
+    <section id="sec-notice" class="scroll-mt-4 space-y-4">
+      <div class="text-center">
+        <span class="inline-block bg-magentaLight text-magenta font-bold text-sm px-4 py-1 rounded-full border border-magenta/25 mb-1.5">
+          貼心小叮嚀
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black text-navy">
+          📌 家長必看注意事項
+        </h2>
+      </div>
+
+      <div class="space-y-3.5">
+        <!-- 卡片 1 -->
+        <div class="bg-white rounded-3xl border-2 border-coral/35 p-5 shadow-card flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-coralLight text-2xl flex items-center justify-center shrink-0">
+            ⏰
+          </div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-navy">07:30–07:50 到校</h3>
+            <p class="text-base text-charcoal mt-1">
+              請於 08:00 前搬椅子到休息區就座，精彩的校慶活動就開始囉！
+            </p>
+          </div>
+        </div>
+
+        <!-- 卡片 2 -->
+        <div class="bg-white rounded-3xl border-2 border-sky/40 p-5 shadow-card flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-skyLight text-2xl flex items-center justify-center shrink-0">
+            🚫
+          </div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-navy">校內不開放停車</h3>
+            <p class="text-base text-charcoal mt-1">
+              當天與會者眾，為了維護學童與行人安全，校內沒有提供家長汽車及機車停放！
+            </p>
+          </div>
+        </div>
+
+        <!-- 卡片 3 -->
+        <div class="bg-white rounded-3xl border-2 border-grass/45 p-5 shadow-card flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-grassLight text-2xl flex items-center justify-center shrink-0">
+            🎉
+          </div>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-navy">12/24（四）補假一天</h3>
+            <p class="text-base text-charcoal mt-1">
+              115 年 12 月 24 日（四）本校運動會補假，祝大家假期愉快～
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 頁尾落款：五彩瑞寶標誌 ==================== -->
+    <footer class="bg-white rounded-3xl border-2 border-[#EFE4CE] shadow-soft p-6 sm:p-8 text-center">
+      <div id="logo-visual" class="w-56 sm:w-64 mx-auto mb-3">
+        <!-- 五彩瑞寶標誌 SVG（洋紅／黃／綠／藍四片葉子＋深藍 Rui-Bo 松鼠剪影＋童趣・智慧・超越） -->
+        <svg id="ruibo-logo-svg" class="w-full h-auto" viewBox="0 0 360 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五彩瑞寶 Rui-Bo 童趣 智慧 超越標誌">
+          <!-- 天藍葉 -->
+          <path d="M126 112 C 132 58, 165 25, 198 14 C 212 56, 196 102, 134 118 Z" fill="#4DA6DB" />
+          <path d="M134 113 L 188 30 M 156 80 L 148 64 M 168 62 L 185 58" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+          <!-- 草綠葉 -->
+          <path d="M110 142 C 92 94, 102 52, 122 28 C 152 56, 158 106, 114 148 Z" fill="#6BBF59" />
+          <path d="M113 142 L 122 44 M 117 108 L 104 94 M 119 86 L 134 74" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+          <!-- 陽光黃葉 -->
+          <path d="M112 184 C 72 152, 56 112, 60 80 C 98 84, 126 122, 116 186 Z" fill="#F5C542" />
+          <path d="M112 178 L 70 96 M 98 150 L 80 144 M 88 130 L 98 114" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+          <!-- 洋紅葉 -->
+          <path d="M174 238 C 110 242, 58 214, 34 162 C 84 148, 136 168, 174 238 Z" fill="#D91E75" />
+          <path d="M162 232 L 54 170 M 128 212 L 114 222 M 104 198 L 110 182" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+          <!-- 深海藍 Rui-Bo 松鼠剪影 -->
+          <path d="M172 224 C 142 204, 136 168, 152 142 C 160 128, 154 116, 138 122 C 148 102, 178 100, 192 118 C 202 132, 192 154, 178 164 C 166 174, 166 196, 182 210 C 176 184, 192 156, 224 154 C 234 154, 244 156, 252 160 C 254 146, 262 130, 270 130 C 276 130, 278 140, 278 146 C 296 152, 308 168, 308 186 C 308 196, 294 200, 276 196 C 266 194, 256 186, 244 180 C 224 172, 200 180, 192 202 C 186 218, 190 232, 202 238 L 186 238 C 180 234, 176 230, 172 224 Z" fill="#1E3A5F" />
+          <circle cx="288" cy="166" r="4.5" fill="#FFFFFF" />
+          <path d="M204 204 C 204 188, 222 184, 232 196 C 240 206, 234 222, 218 224 L 246 238 L 224 238 L 204 222 Z" fill="#1E3A5F" />
+          <text x="254" y="235" fill="#1E3A5F" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" font-weight="900" font-size="30">ui-Bo</text>
+
+          <!-- 繁體中文「童趣・智慧・超越」洋紅圓形徽章 -->
+          <g transform="translate(182, 260)" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" font-weight="700" font-size="12">
+            <circle cx="0" cy="0" r="11.5" fill="#D91E75" /><text x="0" y="4.5" text-anchor="middle" fill="#FFFFFF">童</text>
+            <circle cx="26" cy="0" r="11.5" fill="#D91E75" /><text x="26" y="4.5" text-anchor="middle" fill="#FFFFFF">趣</text>
+            <circle cx="56" cy="0" r="11.5" fill="#D91E75" /><text x="56" y="4.5" text-anchor="middle" fill="#FFFFFF">智</text>
+            <circle cx="82" cy="0" r="11.5" fill="#D91E75" /><text x="82" y="4.5" text-anchor="middle" fill="#FFFFFF">慧</text>
+            <circle cx="112" cy="0" r="11.5" fill="#D91E75" /><text x="112" y="4.5" text-anchor="middle" fill="#FFFFFF">超</text>
+            <circle cx="138" cy="0" r="11.5" fill="#D91E75" /><text x="138" y="4.5" text-anchor="middle" fill="#FFFFFF">越</text>
+          </g>
+        </svg>
+      </div>
+
+      <p class="text-lg sm:text-xl font-black text-navy">
+        高雄市前鎮區瑞豐國民小學 53 週年校慶籌備團隊 敬邀
+      </p>
+      <p class="text-sm text-muted mt-1.5">
+        童趣・智慧・超越｜115 年 12 月 19 日（六）誠摯期待您的蒞臨
+      </p>
+    </footer>
+  </main>
+
+  <!-- ==================== 6. 手機底部固定快速導覽列 ==================== -->
+  <nav aria-label="主要導覽列" class="fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-[#E6DAC2] shadow-lg bottom-nav-safe">
+    <div class="max-w-2xl mx-auto grid grid-cols-5">
+      <a href="#sec-hero" data-nav="sec-hero" class="bottom-nav-item flex flex-col items-center justify-center py-2.5 text-coral font-bold transition-colors">
+        <span class="text-xl leading-none">🏠</span>
+        <span class="text-sm mt-1">首頁</span>
+      </a>
+      <a href="#sec-schedule" data-nav="sec-schedule" class="bottom-nav-item flex flex-col items-center justify-center py-2.5 text-muted hover:text-navy font-bold transition-colors">
+        <span class="text-xl leading-none">📋</span>
+        <span class="text-sm mt-1">流程</span>
+      </a>
+      <a href="#sec-map" data-nav="sec-map" class="bottom-nav-item flex flex-col items-center justify-center py-2.5 text-muted hover:text-navy font-bold transition-colors">
+        <span class="text-xl leading-none">🗺️</span>
+        <span class="text-sm mt-1">地圖</span>
+      </a>
+      <a href="#sec-game" data-nav="sec-game" class="bottom-nav-item flex flex-col items-center justify-center py-2.5 text-muted hover:text-navy font-bold transition-colors">
+        <span class="text-xl leading-none">🎯</span>
+        <span class="text-sm mt-1">闖關</span>
+      </a>
+      <a href="#sec-notice" data-nav="sec-notice" class="bottom-nav-item flex flex-col items-center justify-center py-2.5 text-muted hover:text-navy font-bold transition-colors">
+        <span class="text-xl leading-none">📌</span>
+        <span class="text-sm mt-1">提醒</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ==================== 校園地圖全螢幕放大檢視視窗 ==================== -->
+  <div id="map-modal" class="fixed inset-0 z-[90] hidden bg-navy/85 backdrop-blur-sm flex flex-col">
+    <div class="flex items-center justify-between px-4 py-3 bg-white border-b border-[#E5D7BC]">
+      <div class="font-black text-navy text-base">🗺️ 校園地圖全螢幕檢視（可左右上下滑動）</div>
+      <button type="button" onclick="closeMapModal()" class="bg-coral text-white font-bold text-sm px-4 py-1.5 rounded-xl">
+        關閉 ✕
+      </button>
+    </div>
+    <div id="map-modal-body" class="flex-1 overflow-auto p-4 bg-[#EAE3D2]">
+      <!-- 由 JS 動態複製高清晰 SVG 並放大呈現 -->
+    </div>
+  </div>
+
+  <!-- ==================== 互動腳本 ==================== -->
+  <script>
+    /**
+     * 圖片素材替換設定：
+     * 部署至 GitHub Pages 時，若想替換為外部 PNG/JPG 圖片檔，
+     * 只需填入對應檔名（例如 './ruibo.png'），留空或載入失敗則自動顯示內建高清晰向量圖。
+     */
+    const ASSET_CONFIG = {
+      mascotImageUrl: '',
+      logoImageUrl: '',
+      posterImageUrl: ''
+    };
+
+    (function initCustomAssets() {
+      if (ASSET_CONFIG.mascotImageUrl) {
+        const box = document.getElementById('mascot-visual');
+        const svg = document.getElementById('ruibo-mascot-svg');
+        const img = document.createElement('img');
+        img.src = ASSET_CONFIG.mascotImageUrl;
+        img.alt = '瑞豐國小吉祥物瑞寶 Rui-Bo';
+        img.className = 'w-full h-full object-contain rounded-full';
+        img.onerror = () => { img.remove(); svg.style.display = 'block'; };
+        svg.style.display = 'none';
+        box.appendChild(img);
+      }
+      if (ASSET_CONFIG.logoImageUrl) {
+        const box = document.getElementById('logo-visual');
+        const svg = document.getElementById('ruibo-logo-svg');
+        const img = document.createElement('img');
+        img.src = ASSET_CONFIG.logoImageUrl;
+        img.alt = '五彩瑞寶 Rui-Bo 標誌';
+        img.className = 'w-full h-auto object-contain';
+        img.onerror = () => { img.remove(); svg.style.display = 'block'; };
+        svg.style.display = 'none';
+        box.appendChild(img);
+      }
+    })();
+
+    // ==================== 瑞寶隨機加油語 ====================
+    const CHEER_MESSAGES = [
+      '5動青春 3耀瑞豐！',
+      '歡迎蒞臨瑞豐國小 53 週年校慶！',
+      '記得去思源樓和采豐樓玩闖關摸彩喔！',
+      '各位小小運動員們，加油！衝呀！',
+      '集滿 5 關以上別忘了投服務台摸彩箱喔！'
+    ];
+    let cheerIdx = 0;
+
+    function handleMascotClick() {
+      triggerConfetti();
+      const speech = document.getElementById('mascot-speech');
+      speech.textContent = CHEER_MESSAGES[cheerIdx % CHEER_MESSAGES.length];
+      cheerIdx += 1;
+    }
+
+    // ==================== 1. 即時倒數計時器 ====================
+    function updateCountdown() {
+      const startMs = new Date('2026-12-19T08:00:00+08:00').getTime();
+      const endMs = new Date('2026-12-19T12:45:00+08:00').getTime();
+      const nowMs = Date.now();
+      const diff = startMs - nowMs;
+
+      const statusEl = document.getElementById('countdown-status');
+      const dEl = document.getElementById('cd-days');
+      const hEl = document.getElementById('cd-hours');
+      const mEl = document.getElementById('cd-mins');
+      const sEl = document.getElementById('cd-secs');
+
+      if (diff <= 0) {
+        if (nowMs <= endMs) {
+          statusEl.textContent = '🎉 瑞豐國小 53 週年校慶運動會熱烈進行中！';
+          statusEl.className = 'text-base sm:text-lg font-black text-coral mb-2.5';
+        } else {
+          statusEl.textContent = '✨ 活動圓滿結束！祝大家 12/24（四）補假愉快～';
+          statusEl.className = 'text-base sm:text-lg font-black text-[#245A1A] mb-2.5';
+        }
+        dEl.textContent = '00';
+        hEl.textContent = '00';
+        mEl.textContent = '00';
+        sEl.textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(diff / 86400000);
+      const hours = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+
+      dEl.textContent = String(days).padStart(2, '0');
+      hEl.textContent = String(hours).padStart(2, '0');
+      mEl.textContent = String(mins).padStart(2, '0');
+      sEl.textContent = String(secs).padStart(2, '0');
+    }
+
+    // ==================== 2. 年級資料與完整 26 項流程 ====================
+    const GRADES = [
+      { id: 'all', label: '全部流程' },
+      {
+        id: 'kinder',
+        label: '幼兒園',
+        restArea: '精進樓北側休息區（靠近北門瑞安街）；東北角半戶外球場另設親子趣味競賽。',
+        summary: '08:00 開幕迎賓表演《舞動瑞豐，讓世界都看見》｜10:20 北跑道全員賽跑',
+        mapTarget: 'rest-kinder'
+      },
+      {
+        id: 'g1',
+        label: '一年級',
+        restArea: '操場東側及東南側休息區（近東門武營路）。',
+        summary: '08:59 準備區就位｜09:04 表演《Happy Fun》｜09:40 南跑道全員賽跑｜10:20 趣味競賽《萌萌瑞寶運松果》',
+        mapTarget: 'rest-g1'
+      },
+      {
+        id: 'g2',
+        label: '二年級',
+        restArea: '操場北側偏東休息區（半戶外球場西側）。',
+        summary: '09:10 表演《catch catch》｜09:40 趣味競賽《推動時代的巨輪》｜10:00 北跑道全員賽跑',
+        mapTarget: 'rest-g2'
+      },
+      {
+        id: 'g3',
+        label: '三年級',
+        restArea: '操場北側中央休息區（北門正南方）。',
+        summary: '09:16 表演《就一起歡樂》｜09:40 北跑道全員賽跑｜10:00 趣味競賽《滴水不漏》',
+        mapTarget: 'rest-g3'
+      },
+      {
+        id: 'g4',
+        label: '四年級',
+        restArea: '操場北側偏西休息區（北門西側、精進樓東北方）。',
+        summary: '09:22 表演《zoo-ooh 熱力四射》｜10:40 大隊接力計時賽（2 組）',
+        mapTarget: 'rest-g4'
+      },
+      {
+        id: 'g5',
+        label: '五年級',
+        restArea: '精進樓南側休息區（升旗台西側）。',
+        summary: '09:28 表演《瑞豐 DAI 勁・活力四射》｜11:00 大隊接力計時賽（2 組）',
+        mapTarget: 'rest-g5'
+      },
+      {
+        id: 'g6',
+        label: '六年級',
+        restArea: '精進樓中側休息區（幼兒園與五年級休息區之間）。',
+        summary: '09:34 表演《Disneyland Opera》｜11:20 大隊接力計時賽（2 組）',
+        mapTarget: 'rest-g6'
+      },
+      {
+        id: 'special',
+        label: '特教班',
+        restArea: '操場南側偏西休息區（檢錄處旁、緊鄰南跑道）。',
+        summary: '10:00 南跑道全員賽跑及趣味競賽《恐龍偷蛋》',
+        mapTarget: 'rest-special'
+      }
+    ];
+
+    const SCHEDULE_ITEMS = [
+      {
+        time: '08:00',
+        title: '開幕式——校慶運動典禮開始 & 迎賓開場「Rui-Bo 活力 Show」',
+        venue: '操場・司令台',
+        who: '全體親師生、幼兒園、社區有氧媽媽班、旗津國小太鼓隊、熱舞社',
+        group: '開幕典禮與頒獎',
+        grades: ['all', 'kinder', 'g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'special'],
+        subItems: [
+          '1. 幼兒園表演：舞動瑞豐，讓世界都看見〔幼稚班〕',
+          '2. 運動員進場〔全體運動員〕',
+          '3. 旗津國小太鼓表演〔旗津國小太鼓隊〕',
+          '4. 有氧媽媽表演：Demon Hunters〔社區有氧媽媽班〕',
+          '5. 活力寶貝熱舞秀（韓風 K-pop）〔熱舞社〕'
+        ]
+      },
+      { time: '08:40', title: '校長介紹貴賓及致詞', venue: '司令台', who: '全體親師生', group: '開幕典禮與頒獎', grades: ['all'] },
+      { time: '08:45', title: '來賓致詞', venue: '司令台', who: '全體親師生', group: '開幕典禮與頒獎', grades: ['all'] },
+      { time: '08:50', title: '運動員宣誓及退場（回休息區）', venue: '操場・司令台', who: '全體運動員', group: '開幕典禮與頒獎', grades: ['all'] },
+      { time: '08:53', title: '頒發資深教職員工獎牌', venue: '頒獎區', who: '獲獎教師', group: '開幕典禮與頒獎', grades: ['all'] },
+      { time: '08:56', title: '頒發家長會證書', venue: '頒獎區', who: '家長會常務委員', group: '開幕典禮與頒獎', grades: ['all'] },
+      { time: '08:59', title: '績優志工獎勵頒獎、一年級準備區就位', venue: '頒獎區、表演進場準備位置', who: '獲獎志工、一年級', group: '開幕典禮與頒獎', grades: ['all', 'g1'] },
+      { time: '09:02', title: '頒發贊助學校特色發展及弱勢扶助顧問感謝狀', venue: '頒獎區', who: '贊助單位', group: '開幕典禮與頒獎', grades: ['all'] },
+      { time: '09:04', title: '一年級表演（Happy Fun）', venue: '操場', who: '一年級', group: '年級大會表演', grades: ['all', 'g1'] },
+      { time: '09:10', title: '二年級表演（catch catch）', venue: '操場', who: '二年級', group: '年級大會表演', grades: ['all', 'g2'] },
+      { time: '09:16', title: '三年級表演（就一起歡樂）', venue: '操場', who: '三年級', group: '年級大會表演', grades: ['all', 'g3'] },
+      { time: '09:22', title: '四年級表演（zoo-ooh 熱力四射）', venue: '操場', who: '四年級', group: '年級大會表演', grades: ['all', 'g4'] },
+      { time: '09:28', title: '五年級表演（瑞豐 DAI 勁・活力四射）', venue: '操場', who: '五年級', group: '年級大會表演', grades: ['all', 'g5'] },
+      { time: '09:34', title: '六年級表演（Disneyland Opera）', venue: '操場', who: '六年級', group: '年級大會表演', grades: ['all', 'g6'] },
+      { time: '09:40', title: '三年級全員賽跑', venue: '北跑道', who: '三年級', group: '賽跑與趣味競賽', grades: ['all', 'g3'] },
+      { time: '09:40', title: '二年級趣味競賽（推動時代的巨輪）', venue: '操場', who: '二年級', group: '賽跑與趣味競賽', grades: ['all', 'g2'] },
+      { time: '09:40', title: '一年級全員賽跑', venue: '南跑道', who: '一年級', group: '賽跑與趣味競賽', grades: ['all', 'g1'] },
+      { time: '10:00', title: '二年級全員賽跑', venue: '北跑道', who: '二年級', group: '賽跑與趣味競賽', grades: ['all', 'g2'] },
+      { time: '10:00', title: '三年級趣味競賽（滴水不漏）', venue: '操場', who: '三年級', group: '賽跑與趣味競賽', grades: ['all', 'g3'] },
+      { time: '10:00', title: '特教班全員賽跑及趣味競賽（恐龍偷蛋）', venue: '南跑道', who: '特教班', group: '賽跑與趣味競賽', grades: ['all', 'special'] },
+      { time: '10:20', title: '幼兒園全員賽跑', venue: '北跑道', who: '幼兒園', group: '賽跑與趣味競賽', grades: ['all', 'kinder'] },
+      { time: '10:20', title: '一年級趣味競賽（萌萌瑞寶運松果）', venue: '操場', who: '一年級', group: '賽跑與趣味競賽', grades: ['all', 'g1'] },
+      { time: '10:40', title: '四年級大隊接力計時賽（2 組）', venue: '操場跑道', who: '四年級', group: '大隊接力', grades: ['all', 'g4'] },
+      { time: '11:00', title: '五年級大隊接力計時賽（2 組）', venue: '操場跑道', who: '五年級', group: '大隊接力', grades: ['all', 'g5'] },
+      { time: '11:20', title: '六年級大隊接力計時賽（2 組）', venue: '操場跑道', who: '六年級', group: '大隊接力', grades: ['all', 'g6'] },
+      { time: '12:35', title: '閉幕式（放學）', venue: '各班教室', who: '全體親師生', group: '閉幕式', grades: ['all', 'kinder', 'g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'special'] }
+    ];
+
+    const GROUP_COLORS = {
+      '開幕典禮與頒獎': 'bg-sunLight text-[#744210] border-sun/60',
+      '年級大會表演': 'bg-coralLight text-coral border-coral/35',
+      '賽跑與趣味競賽': 'bg-skyLight text-navy border-sky/40',
+      '大隊接力': 'bg-magentaLight text-magenta border-magenta/35',
+      '閉幕式': 'bg-grassLight text-[#245A1A] border-grass/45'
+    };
+
+    let currentGrade = 'all';
+    let openingExpanded = false;
+
+    function renderGradeBar() {
+      const bar = document.getElementById('grade-filter-bar');
+      bar.innerHTML = GRADES.map(g => {
+        const active = g.id === currentGrade;
+        const cls = active
+          ? 'bg-coral text-white border-coral shadow-soft'
+          : 'bg-cream hover:bg-sunLight text-navy border-[#E4D5B7]';
+        return `<button type="button" role="tab" aria-selected="${active}" onclick="selectGrade('${g.id}')" class="font-bold text-base px-4 py-2 rounded-full border transition-colors ${cls}">${g.label}</button>`;
+      }).join('');
+    }
+
+    function selectGrade(gradeId) {
+      currentGrade = gradeId;
+      if (gradeId === 'kinder') openingExpanded = true;
+      renderGradeBar();
+      renderSpotlight();
+      renderSchedule();
+    }
+
+    function renderSpotlight() {
+      const card = document.getElementById('grade-spotlight-card');
+      const g = GRADES.find(item => item.id === currentGrade);
+      if (!g || currentGrade === 'all') {
+        card.classList.add('hidden');
+        return;
+      }
+      card.classList.remove('hidden');
+      document.getElementById('spotlight-badge').textContent = `${g.label}專屬導覽`;
+      document.getElementById('spotlight-title').textContent = `${g.label}・休息區與出場重點`;
+      document.getElementById('spotlight-rest').textContent = g.restArea;
+      document.getElementById('spotlight-summary').textContent = g.summary;
+      document.getElementById('spotlight-map-btn').onclick = () => {
+        jumpToMap(g.mapTarget, `${g.label}休息區：${g.restArea}`);
+      };
+    }
+
+    function toggleOpeningDetail() {
+      openingExpanded = !openingExpanded;
+      renderSchedule();
+    }
+
+    function renderSchedule() {
+      const list = document.getElementById('schedule-list');
+      const heading = document.getElementById('schedule-heading');
+      const items = SCHEDULE_ITEMS.filter(item => item.grades.includes(currentGrade));
+      const g = GRADES.find(x => x.id === currentGrade);
+
+      heading.textContent = currentGrade === 'all'
+        ? `完整活動流程表（共 ${items.length} 項）`
+        : `${g.label}專屬活動流程（共 ${items.length} 項）`;
+
+      list.innerHTML = items.map(item => {
+        const badgeCls = GROUP_COLORS[item.group] || 'bg-creamSoft text-navy border-[#E5D7BC]';
+        let subHtml = '';
+        if (item.subItems) {
+          subHtml = `
+            <div class="mt-3 pt-3 border-t border-dashed border-[#E4D5B7]">
+              <button type="button" onclick="toggleOpeningDetail()" class="w-full flex items-center justify-between text-base font-bold text-coral bg-coralLight hover:bg-[#FDE2DE] px-4 py-2.5 rounded-xl transition-colors">
+                <span>🎪 ${openingExpanded ? '收合' : '展開'}迎賓開場「Rui-Bo 活力 Show」5 項細目</span>
+                <span>${openingExpanded ? '▲' : '▼'}</span>
+              </button>
+              ${openingExpanded ? `
+                <ul class="mt-2.5 bg-cream rounded-xl p-4 space-y-2 text-base text-charcoal font-medium">
+                  ${item.subItems.map(s => `<li>${s}</li>`).join('')}
+                </ul>
+              ` : ''}
+            </div>
+          `;
+        }
+
+        return `
+          <article class="bg-white rounded-2xl border border-[#EAE0CC] p-4 sm:p-5 hover:border-sun transition-colors">
+            <div class="flex items-start gap-3.5">
+              <div class="shrink-0 flex flex-col items-center">
+                <span class="text-lg sm:text-xl font-black text-navy bg-creamSoft border border-[#E4D5B7] px-3 py-1.5 rounded-xl tabular-nums">
+                  ${item.time}
+                </span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <span class="text-sm sm:text-[15px] font-bold px-3 py-0.5 rounded-full border ${badgeCls}">${item.group}</span>
+                  <span class="text-sm sm:text-[15px] font-bold text-navy bg-cream px-2.5 py-0.5 rounded-md border border-[#E7DAC1]">📍 ${item.venue}</span>
+                </div>
+                <h4 class="text-lg sm:text-xl font-bold text-navy leading-snug">${item.title}</h4>
+                <p class="text-[15px] text-muted mt-1.5">參加人員：${item.who}</p>
+                ${subHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ==================== 3. 互動校園地圖（縮放、高亮、全螢幕） ====================
+    const MAP_GUIDES = {
+      all: '請由南側「瑞隆路校門口」或北側「瑞安街北門」步行入校。點擊上方按鈕或地圖色塊即可高亮對應區域！',
+      games: 'Rui-Bo 闖關區共 7 關：1–6 關與服務台（領闖關卡／投摸彩箱）在「思源樓玄關（左下）」；第 7 關健康飲食大冒險在「采豐樓玄關（右下）」。',
+      checkin: '采豐樓玄關（右下、校門口進來左手邊）設有「來賓報到處」、「健康飲食大冒險」與「拍照區」；東翼設有「2F校長室 貴賓交流區」。',
+      stage: '司令台、頒獎區與來賓座位區位於操場南側中央；檢錄處與音控・頒獎準備區位於司令台西側。',
+      'kinder-fun': '校園東北角設有「半戶外球場」與「幼兒園親子趣味競賽」專區，南側緊鄰遊戲區！',
+      tracks: '北跑道進行二、三、幼兒園全員賽跑；南跑道進行開幕進場、特教班與一年級賽跑；操場中央為各年級大會表演與趣味競賽。',
+      'rest-kinder': '幼兒園休息區：位於精進樓北側（近北門瑞安街）；東北角半戶外球場另有親子趣味競賽。',
+      'rest-g1': '一年級休息區：分布於操場東側彎道旁及東南側（采豐樓東北方、近東門武營路）。',
+      'rest-g2': '二年級休息區：位於操場北側偏東（半戶外球場西側）。',
+      'rest-g3': '三年級休息區：位於操場北側中央（北門正南方）。',
+      'rest-g4': '四年級休息區：位於操場北側偏西（北門西側、精進樓東北方）。',
+      'rest-g5': '五年級休息區：位於精進樓南側（升旗台西側）。',
+      'rest-g6': '六年級休息區：位於精進樓中側（幼兒園與五年級休息區之間）。',
+      'rest-special': '特教班休息區：位於操場南側偏西（檢錄處旁），緊鄰南跑道！'
+    };
+
+    function highlightMap(target, customDesc) {
+      const zones = document.querySelectorAll('#campus-svg .map-zone');
+      zones.forEach(z => {
+        const tags = (z.getAttribute('data-zone') || '').split(' ');
+        z.classList.remove('map-zone-active', 'map-zone-dimmed');
+        if (target !== 'all') {
+          if (tags.includes(target)) {
+            z.classList.add('map-zone-active');
+          } else {
+            z.classList.add('map-zone-dimmed');
+          }
+        }
+      });
+
+      document.querySelectorAll('.map-btn').forEach(btn => {
+        const active = btn.getAttribute('data-map-target') === target;
+        btn.classList.toggle('ring-2', active);
+        btn.classList.toggle('ring-magenta', active);
+      });
+
+      document.getElementById('map-guide-text').textContent = customDesc || MAP_GUIDES[target] || MAP_GUIDES.all;
+    }
+
+    function jumpToMap(target, customDesc) {
+      document.getElementById('sec-map').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      setTimeout(() => highlightMap(target, customDesc), 300);
+    }
+
+    function setMapZoom(percent) {
+      const wrapper = document.getElementById('map-zoom-wrapper');
+      wrapper.style.width = `${percent}%`;
+      document.querySelectorAll('.zoom-btn').forEach(btn => {
+        const isCurrent = Number(btn.getAttribute('data-zoom')) === percent;
+        btn.className = isCurrent
+          ? 'zoom-btn bg-navy text-white text-sm font-bold px-3 py-1.5 rounded-lg transition-colors'
+          : 'zoom-btn text-navy hover:bg-white text-sm font-bold px-3 py-1.5 rounded-lg transition-colors';
+      });
+    }
+
+    function openMapModal() {
+      const modal = document.getElementById('map-modal');
+      const body = document.getElementById('map-modal-body');
+      const svgClone = document.getElementById('campus-svg').cloneNode(true);
+      svgClone.removeAttribute('id');
+      svgClone.style.width = '960px';
+      svgClone.style.maxWidth = 'none';
+      svgClone.style.height = 'auto';
+      body.innerHTML = '';
+      body.appendChild(svgClone);
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMapModal() {
+      document.getElementById('map-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.map-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        highlightMap(btn.getAttribute('data-map-target'));
+      });
+    });
+
+    // ==================== 4. Rui-Bo 闖關遊樂趣數位集章 ====================
+    const STATIONS = [
+      { id: 1, name: '方塊次元', area: 'siyuan', icon: '🧊', desc: '動腦挑戰立體空間與益智方塊任務。' },
+      { id: 2, name: '機智警察生活', area: 'siyuan', icon: '🚓', desc: '化身小小波麗士，學習生活安全防護。' },
+      { id: 3, name: '拒毒萌芽小尖兵', area: 'siyuan', icon: '🌱', desc: '建立健康觀念，勇敢向毒品說不！' },
+      { id: 4, name: '童心結力', area: 'siyuan', icon: '🤝', desc: '親子同心協力，挑戰默契合作關卡。' },
+      { id: 5, name: '搶救地球大作戰', area: 'siyuan', icon: '🌍', desc: '環保愛地球，資源分類動手做。' },
+      { id: 6, name: '護齒小博士', area: 'siyuan', icon: '🦷', desc: '學習正確潔牙保健，守護燦爛笑容！' },
+      { id: 7, name: '健康飲食大冒險', area: 'caifeng', icon: '🥗', desc: '認識均衡營養，闖關後可順道到旁邊拍照區留念！' }
+    ];
+
+    let stampedIds = [];
+    try {
+      const saved = localStorage.getItem('ruifeng53_digital_stamps');
+      if (saved) stampedIds = JSON.parse(saved);
+    } catch (e) {
+      stampedIds = [];
+    }
+
+    function toggleStamp(id) {
+      const idx = stampedIds.indexOf(id);
+      if (idx > -1) {
+        stampedIds.splice(idx, 1);
+      } else {
+        stampedIds.push(id);
+        if (stampedIds.length === 5) {
+          triggerConfetti();
+          showToast('🎉', '恭喜集滿 5 關！記得將紙本摸彩券投入服務台摸彩箱喔！');
+        }
+      }
+      try {
+        localStorage.setItem('ruifeng53_digital_stamps', JSON.stringify(stampedIds));
+      } catch (e) {}
+      renderStations();
+    }
+
+    function renderStations() {
+      const buildCard = (st) => {
+        const done = stampedIds.includes(st.id);
+        const cardCls = done
+          ? 'bg-grassLight border-grass'
+          : 'bg-cream hover:bg-creamSoft border-[#E5D7BC]';
+        return `
+          <button type="button" onclick="toggleStamp(${st.id})"
+                  class="text-left p-4 rounded-2xl border-2 transition-colors flex items-start gap-3.5 ${cardCls}">
+            <div class="w-12 h-12 rounded-xl bg-white border border-[#E5D7BC] flex items-center justify-center text-2xl shrink-0">
+              ${st.icon}
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-bold text-navy">${st.id}. ${st.name}</span>
+                <span class="text-sm font-bold px-3 py-0.5 rounded-full shrink-0 ${done ? 'bg-grass text-white' : 'bg-white text-muted border border-[#DFD2B8]'}">
+                  ${done ? '✓ 已闖關' : '蓋章'}
+                </span>
+              </div>
+              <p class="text-[15px] text-muted mt-1 leading-relaxed">${st.desc}</p>
+            </div>
+          </button>
+        `;
+      };
+
+      document.getElementById('stations-siyuan').innerHTML = STATIONS.filter(s => s.area === 'siyuan').map(buildCard).join('');
+      document.getElementById('stations-caifeng').innerHTML = STATIONS.filter(s => s.area === 'caifeng').map(buildCard).join('');
+
+      const count = stampedIds.length;
+      document.getElementById('stamp-count').textContent = count;
+      document.getElementById('stamp-bar').style.width = `${Math.round((count / 7) * 100)}%`;
+
+      const badge = document.getElementById('stamp-badge');
+      const congrats = document.getElementById('stamp-congrats');
+      if (count >= 5) {
+        badge.textContent = '🎉 已達摸彩資格！';
+        badge.className = 'text-sm font-bold px-3.5 py-1 rounded-full bg-coral text-white';
+        congrats.classList.remove('hidden');
+      } else {
+        badge.textContent = `還差 ${5 - count} 關達摸彩資格`;
+        badge.className = 'text-sm font-bold px-3.5 py-1 rounded-full bg-creamSoft text-muted';
+        congrats.classList.add('hidden');
+      }
+    }
+
+    // ==================== 5. 複製連結與 Toast 提示 ====================
+    let toastTimer = null;
+    function showToast(icon, text) {
+      const box = document.getElementById('toast-box');
+      document.getElementById('toast-icon').textContent = icon;
+      document.getElementById('toast-text').textContent = text;
+      box.classList.remove('opacity-0');
+      box.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.remove('opacity-100');
+        box.classList.add('opacity-0');
+      }, 2800);
+    }
+
+    function copyInviteLink() {
+      const input = document.createElement('textarea');
+      input.value = window.location.href;
+      input.style.position = 'fixed';
+      input.style.opacity = '0';
+      document.body.appendChild(input);
+      input.select();
+      try {
+        document.execCommand('copy');
+        showToast('🔗', '已複製邀請函連結，快貼到 LINE 群組分享吧！');
+      } catch (err) {
+        showToast('💡', '請直接複製瀏覽器網址列分享給親友喔！');
+      }
+      document.body.removeChild(input);
+    }
+
+    // ==================== 6. 底部導覽列捲動同步高亮 ====================
+    function setupScrollSpy() {
+      const sections = ['sec-hero', 'sec-schedule', 'sec-map', 'sec-game', 'sec-notice'];
+      const navLinks = document.querySelectorAll('.bottom-nav-item');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            navLinks.forEach(link => {
+              const isMatch = link.getAttribute('data-nav') === id;
+              link.classList.toggle('text-coral', isMatch);
+              link.classList.toggle('text-muted', !isMatch);
+            });
+          }
+        });
+      }, { rootMargin: '-30% 0px -55% 0px' });
+
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+    }
+
+    // ==================== 7. 輕快慶典彩紙粒子特效 ====================
+    const canvas = document.getElementById('confetti-canvas');
+    const ctx = canvas.getContext('2d');
+    let confettiPieces = [];
+    let animFrame = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function triggerConfetti() {
+      const colors = ['#EE6C5B', '#4DA6DB', '#F5C542', '#6BBF59', '#D91E75'];
+      const cx = window.innerWidth / 2;
+      const cy = Math.min(window.innerHeight * 0.34, 280);
+      for (let i = 0; i < 55; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 3.5 + Math.random() * 7.5;
+        confettiPieces.push({
+          x: cx,
+          y: cy,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 3.5,
+          size: 6 + Math.random() * 5,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rot: Math.random() * 360,
+          vRot: (Math.random() - 0.5) * 10,
+          life: 85 + Math.random() * 35
+        });
+      }
+      if (!animFrame) loopConfetti();
+    }
+
+    function loopConfetti() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      confettiPieces.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.22;
+        p.vx *= 0.985;
+        p.rot += p.vRot;
+        p.life -= 1;
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate((p.rot * Math.PI) / 180);
+        ctx.globalAlpha = Math.max(0, Math.min(1, p.life / 25));
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+        ctx.restore();
+      });
+
+      confettiPieces = confettiPieces.filter(p => p.life > 0 && p.y < canvas.height + 20);
+      if (confettiPieces.length > 0) {
+        animFrame = requestAnimationFrame(loopConfetti);
+      } else {
+        animFrame = null;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    // ==================== 初始化 ====================
+    window.addEventListener('load', () => {
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+      renderGradeBar();
+      renderSchedule();
+      renderStations();
+      setupScrollSpy();
+    });
+  </script>
+</body>
+</html>
